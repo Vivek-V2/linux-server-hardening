@@ -1,0 +1,6 @@
+---
+ssh_port: 22
+allowed_tcp_ports: []          # e.g. [80, 443]
+fail2ban_maxretry: 5
+fail2ban_bantime: 3600
+password_max_days: 90
