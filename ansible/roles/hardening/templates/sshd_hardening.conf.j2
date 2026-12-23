@@ -1,0 +1,11 @@
+# Managed by Ansible — linux-server-hardening
+Port {{ ssh_port }}
+PermitRootLogin no
+PasswordAuthentication no
+ChallengeResponseAuthentication no
+PubkeyAuthentication yes
+MaxAuthTries 3
+ClientAliveInterval 300
+ClientAliveCountMax 2
+X11Forwarding no
+AllowTcpForwarding no
