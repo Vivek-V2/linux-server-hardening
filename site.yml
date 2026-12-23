@@ -1,0 +1,6 @@
+---
+- name: Harden Linux servers to security baseline
+  hosts: servers
+  become: true
+  roles:
+    - hardening
